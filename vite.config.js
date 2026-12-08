@@ -1,11 +1,11 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import {createHtmlPlugin} from 'vite-plugin-html';
+import { ViteMinifyPlugin } from 'vite-plugin-minify'
 
 export default defineConfig({
   plugins: [
     react({ compiler: true }),
-    createHtmlPlugin()
+    ViteMinifyPlugin({})
   ],
   server: {
     port: 8080,

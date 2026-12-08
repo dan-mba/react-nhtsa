@@ -1,5 +1,2 @@
 minimumReleaseAge: 1440
-allowBuilds:
-  esbuild: false
-overrides:
-  "browserslist": "^4.28.7"
+
